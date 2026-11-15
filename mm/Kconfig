@@ -1297,4 +1297,12 @@ config NUMA_EMU
 
 source "mm/damon/Kconfig"
 
+config RENESAS_MFIS_ECC
+	bool "enable DRAM ECC error interrupt"
+	default n
+	help
+	 This feature enable user to catch interrupt when an error in DRAM
+	 detected by ECC.
+	 The error detected can be single/multiple bits error.
+
 endmenu
